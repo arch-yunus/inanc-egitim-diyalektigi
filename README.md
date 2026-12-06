@@ -122,3 +122,7 @@ Bu repo, tarafların birbirini ikna etmeye çalıştığı bir ideolojik cephe d
 2. **Nesnel Dil:** "Doğru/Yanlış", "İyi/Kötü" gibi normatif yargılar yerine "Etki/Çıktı/Tepki" gibi işlevsel kavramlar kullanılmalıdır.
 
 ```
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
